@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rgb-Color-Generator</title>
+    <link rel="shortcut icon" href="rgbFav.jpg" type="image/x-icon">
+    <link rel="stylesheet" href="rgbColorGenerator.css">
+</head>
+<body>
+    <button onclick="rgbColorGenerator()">Generate Color</button>
+</body>
+</html>
+<script>
+    let bodyTag = document.body
+
+    function rgbColorGenerator() {
+        let firstRgbValue = Math.floor(Math.random() * 256)
+        let secondRgbValue = Math.floor(Math.random() * 256)
+        let thirdRgbValue = Math.floor(Math.random() * 256)
+        let generatedColors = `rgb(${firstRgbValue}, ${secondRgbValue}, ${thirdRgbValue})`
+        console.log(generatedColors);
+        bodyTag.style.backgroundColor = generatedColors
+    }
+</script>
